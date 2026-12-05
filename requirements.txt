@@ -1,0 +1,8 @@
+# the requirements used:
+#============================
+streamlit
+pandas
+numpy
+joblib
+scikit-learn
+matplotlib
